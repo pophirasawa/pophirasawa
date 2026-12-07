@@ -11,15 +11,6 @@
   </url>
   
   <url>
-    <loc>https://pophirasawa.top/wiki/about/index.html</loc>
-    
-    <lastmod>2026-10-08</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://pophirasawa.top/wiki/categories/index.html</loc>
     
     <lastmod>2026-10-08</lastmod>
@@ -30,6 +21,15 @@
   
   <url>
     <loc>https://pophirasawa.top/wiki/tags/index.html</loc>
+    
+    <lastmod>2026-10-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://pophirasawa.top/wiki/about/index.html</loc>
     
     <lastmod>2026-10-08</lastmod>
     
