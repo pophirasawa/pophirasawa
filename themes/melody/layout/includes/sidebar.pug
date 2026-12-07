@@ -58,6 +58,13 @@
         a(href=url_for(config.category_dir)).author-info-articles__categories.article-meta
           span.pull-left= _p('sidebar.categories')
           span.pull-right= site.categories.length
+    each group in (theme.friend_link_groups || [])
+      if group.title && group.links
+        hr
+        .author-info-links
+          .author-info-links__title.text-center= group.title
+          each url, name in group.links
+            a.author-info-links__name.text-center(href=url)= name
     if theme.links_title
       hr
       .author-info-links

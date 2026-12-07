@@ -5,6 +5,10 @@ date: 2021-11-04 13:52:29
 
 > 有没有一种可能，以下的都是超人捏
 
+# 乐队成员
+
+**jiooob：**[JioooBasement - 无根避难所](https://jiooobasement.generaltechstudio.com/)
+
 # 确实
 
 **Jnnnnn：**[POPCHICKEN's Blog](https://jnn.icu/)

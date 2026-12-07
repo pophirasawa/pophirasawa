@@ -1728,6 +1728,9 @@ a.fancybox:focus {
 #sidebar .author-info-articles .article-meta:hover .pull-right {
   color: #00c4b6;
 }
+#sidebar .author-info-links {
+  display: flow-root;
+}
 #sidebar .author-info-links__title {
   margin-bottom: 0.4rem;
   font-size: 0.8rem;
