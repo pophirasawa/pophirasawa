@@ -77,10 +77,13 @@ html[data-theme="dark"] .theme-icon-sun { display: block; }
   color: var(--blog-link, #39c5bb);
 }
 html[data-theme="dark"] #sidebar { background: var(--blog-surface); box-shadow: inset -1px 0 var(--blog-border); }
+@media (max-width: 1024px) {
+  html[data-theme="dark"] #toggle-sidebar { background: var(--blog-surface); color: var(--blog-text); border-color: var(--blog-link); }
+}
 html[data-theme="dark"] #sidebar .author-info-articles .article-meta .pull-right { background: var(--blog-bg); color: var(--blog-link); }
 html[data-theme="dark"] #sidebar .author-info-articles .article-meta .pull-right::before { border-right-color: var(--blog-bg); }
 html[data-theme="dark"] #sidebar .author-info__description { color: var(--blog-muted); }
-html[data-theme="dark"] #sidebar .author-info .follow-button a, html[data-theme="dark"] #sidebar .toggle-sidebar-info span, html[data-theme="dark"] #sidebar .author-info-articles .article-meta, html[data-theme="dark"] #sidebar .author-info-links__name, html[data-theme="dark"] .recent-post-item .more {
+html[data-theme="dark"] #sidebar .author-info .follow-button a, html[data-theme="dark"] #sidebar .toggle-sidebar-info button, html[data-theme="dark"] #sidebar .author-info-articles .article-meta, html[data-theme="dark"] #sidebar .author-info-links__name, html[data-theme="dark"] .recent-post-item .more {
   background: var(--blog-control-bg);
   color: var(--blog-control-text);
 }
@@ -140,7 +143,7 @@ html[data-theme="dark"] #sidebar .author-info-links__name::before { background: 
 html[data-theme="dark"] #sidebar .author-info-articles .article-meta .pull-right { background: var(--blog-surface); }
 html[data-theme="dark"] #sidebar .author-info-articles .article-meta .pull-right::before { border-right-color: var(--blog-surface); }
 html[data-theme="dark"] #sidebar .author-info-articles .article-meta:hover { background: var(--blog-control-hover); }
-html[data-theme="dark"] #sidebar .toggle-sidebar-info span:hover { background: var(--blog-control-hover); }
+html[data-theme="dark"] #sidebar .toggle-sidebar-info button:hover { background: var(--blog-control-hover); }
 html[data-theme="dark"] #sidebar .sidebar-toc .toc-link.active { border-right-color: var(--blog-link); }
 html[data-theme="dark"] #sidebar .sidebar-toc__progress { color: var(--blog-link); }
 html[data-theme="dark"] hr::before { color: var(--blog-muted); }

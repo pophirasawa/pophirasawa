@@ -42,7 +42,11 @@ html(lang=Array.isArray(config.language) ? config.language[0] : config.language)
   body
     if theme.fireworks
       canvas.fireworks
-    i.fa.fa-arrow-right#toggle-sidebar(aria-hidden="true")
+    button#toggle-sidebar(type="button" hidden aria-label="打开侧栏" aria-controls="sidebar" aria-expanded="false")
+      i.fa.fa-arrow-right.sidebar-desktop-icon(aria-hidden="true")
+      i.fa.fa-bars.sidebar-mobile-icon(aria-hidden="true")
+      span.sidebar-toggle-label 侧栏
+    #sidebar-backdrop(hidden aria-hidden="true")
     include ./sidebar.pug
     if (!is_post())
       include ./nav.pug

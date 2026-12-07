@@ -109,7 +109,6 @@ scripts:
   - /js/sidebar.js
   - /js/copy.js
   - /js/fireworks.js
-  - /js/transition.js
   - /js/scroll.js
   - /js/head.js
 

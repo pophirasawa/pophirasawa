@@ -5,12 +5,9 @@ $(function () {
   // main of scroll
   $(window).scroll(throttle(function (event) {
     var currentTop = $(this).scrollTop()
-    if (!isMobile()) {
-      // percentage inspired by hexo-theme-next
-      scrollPercent(currentTop)
-      // head position
-      findHeadPosition(currentTop)
-    }
+    // The table of contents is also available in the mobile drawer.
+    scrollPercent(currentTop)
+    findHeadPosition(currentTop)
     var isUp = scrollDirection(currentTop)
     if (currentTop > 56) {
       if (isUp) {

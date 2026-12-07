@@ -1,9 +1,10 @@
-- const showToc = is_post() && theme.toc.enable
 -
   let tocNumber
   if (page.toc_number !== undefined) tocNumber = page.toc_number
   else if (theme.toc.number !== undefined) tocNumber = theme.toc.number
   else tocNumber = true
+  const tocContent = is_post() && theme.toc.enable ? toc(page.content, {list_number: tocNumber}) : ''
+  const showToc = Boolean(tocContent)
   let currentPageType = is_post()
     ? 'post'
     : is_home()
@@ -23,10 +24,14 @@
     display = 'false'
   }
 -
-#sidebar(data-display=display)
+#sidebar(data-display=display aria-label="侧栏" aria-hidden="true" tabindex="-1" inert)
+  .sidebar-mobile-header
+    span 侧栏
+    button.sidebar-close(type="button" aria-label="关闭侧栏")
+      i.fa.fa-times(aria-hidden="true")
   if(showToc)
     .toggle-sidebar-info.text-center
-      span(data-toggle= _p('sidebar.toggle_article'))= _p('sidebar.toggle_site')
+      button(type="button" data-toggle= _p('sidebar.toggle_article'))= _p('sidebar.toggle_site')
       hr
     .sidebar-toc
       div.sidebar-toc__title= _p('sidebar.catalog')
@@ -35,7 +40,7 @@
         span.progress-num 0
         span.progress-percentage %
         div.sidebar-toc__progress-bar
-      div.sidebar-toc__content!=toc(page.content, {list_number: tocNumber})
+      div.sidebar-toc__content!=tocContent
   .author-info(class= showToc ? 'hide' : undefined)
     .author-info__avatar.text-center
       img(src=theme.avatar || url_for('/img/avatar.png'))
