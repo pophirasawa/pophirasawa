@@ -7,11 +7,11 @@ date: 2021-11-04 13:52:29
 
 # 終電
 
-**jiooob：**[JioooBasement - 无根避难所](https://jiooobasement.generaltechstudio.com/)
+**jiooob：**[jiooob's Blog](https://jiooobasement.generaltechstudio.com/)
 
-**woodash：**[Woodash * 灰分](https://woodash.cc/)
+**woodash：**[woodash's Blog](https://woodash.cc/)
 
-**q0：**[akirei秋翎的伊甸园](https://q0sblog.pages.dev/)
+**q0：**[q0's Blog](https://q0sblog.pages.dev/)
 
 # 确实
 
